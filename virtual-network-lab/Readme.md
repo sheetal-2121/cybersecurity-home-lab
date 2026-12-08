@@ -29,9 +29,10 @@ Designed and configured a virtual cybersecurity lab using Oracle VirtualBox to e
 - Securely event investigation
 
 ## Project Documentation
-- [Documentation] (Documentation.md)
-- [Commands] (commands.md)
-- [Screenshots] (screenshots/)
+</>
+- [Documentation](Documentation.md)
+- [Commands](commands.md)
+- [Screenshots](screenshots/)
 
 *Project Evidence*
 Screenshots, network diagrams, commands and detailed configuration notes are available in this repository.
