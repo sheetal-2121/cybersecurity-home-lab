@@ -118,6 +118,7 @@ Virtual machines are configured to communicate through the shared virtual networ
 
 ### Virtual Machine IP Address
 | Virtual Machine | IP Address |
+|---|---|
 | Kali Linux | To Be Documented |
 | Metasploitable2 | To Be Documented |
 
