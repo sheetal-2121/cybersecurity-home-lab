@@ -1,27 +1,40 @@
-Virtual Network Lab
+# Virtual Network Lab
 
-Overview
+## Overview
 Designed and configured a virtual cybersecurity lab using Oracle VirtualBox to explore virtual machine networking and basic connectivity testing.
 
-Lab Environment
+## Lab Environment
 - Oracle VirtualBox 7.2
 - Kali Linux
 - Metasploitable2
 
-Network Setup
-Configured a shared NAT Network named `myNat network` to enable communication between virtual machines.
+## Tools and technologies
+- Nmap
+- Wireshark
+- Windows defender firewall
+- Windows event viewer
 
-Practical Implementation
-- Configured virtual machines.
-- Set up NAT Network connectivity.
-- Identified IP addresses using Linux networking commands.
-- Tested connectivity using ICMP ping.
+## Project Module
+1. Virtual Network Configuration
+2. Network Discovery and Port Scanning
+3. Network Traffic Analysis.
+4. Firewall Configuration Setting
+5. Windows Event Log Analysis
 
-Verification
-Successfully tested connectivity between Kali Linux and Metasploitable2.
+## Skills Demonstrated
+- Virtualization and networking
+- Networking reconnaisance
+- Packet Analysis
+- Firewall management
+- Securely event investigation
 
-Project Evidence
+## Project Documentation
+- [Documentation] (Documentation.md)
+- [Commands] (commands.md)
+- [Screenshots] (screenshots/)
+
+*Project Evidence*
 Screenshots, network diagrams, commands and detailed configuration notes are available in this repository.
 
 ## Security Considerations
-Metasploitable2 is intentionally vulnerable and was used in an isolated lab environment.
+All practical activities are performed under secured environment within an authorized virtual lab. Metasploitable2 is intentionally vulnerable and remains isolated from external network.
