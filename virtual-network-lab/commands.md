@@ -1,6 +1,6 @@
-**COMMANDS USED IN THIS LAB**
+#COMMANDS USED IN THIS LAB
 
-# NETWORK COMMANDS:
+## NETWORK COMMANDS:
 1. *ip addr* -> This command is used to display network interface and IP address on a linux system.
 (Used in Kali linux)
 
