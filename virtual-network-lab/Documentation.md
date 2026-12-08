@@ -12,6 +12,7 @@ This project involves building and expanding a virtual cybersecurity lab using O
 
 ## 3. Lab Environment
 | Components | Details |
+|---|---|
 | Host Operating System | Windows 11 |
 | Virtualization Software | Oracle Virtual Box | 
 | VM 1 | Kali Linux |
