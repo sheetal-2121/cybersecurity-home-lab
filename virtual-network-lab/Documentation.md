@@ -92,7 +92,7 @@ This project involves building and expanding a virtual cybersecurity lab using O
 - Basic Security Testing
 - Understanding Traffic Filtering
 
-###Module 5: Windows Event Log Analysis
+### Module 5: Windows Event Log Analysis
 
 **OBJECTIVES:** Explore windows event logs and understand how system activities are recorded.
 
