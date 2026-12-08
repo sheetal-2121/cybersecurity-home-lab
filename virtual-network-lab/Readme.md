@@ -33,7 +33,7 @@ Designed and configured a virtual cybersecurity lab using Oracle VirtualBox to e
 - [Commands](commands.md)
 - [Screenshots](screenshots/)
 
-*Project Evidence*
+## Project Evidence
 Screenshots, network diagrams, commands and detailed configuration notes are available in this repository.
 
 ## Security Considerations
