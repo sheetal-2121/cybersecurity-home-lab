@@ -1,5 +1,3 @@
-# Virtual Network and Security Monitoring Lab 
-
 ## 1. Project Overview
 This project involves building and expanding a virtual cybersecurity lab using Oracle VirtualBox. The lab provides a practical enforcement for learning network configuration, network discovery, traffic analysis, firewall security and windows even investigation.
 
