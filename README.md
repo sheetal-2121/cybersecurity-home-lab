@@ -22,8 +22,6 @@ Designed and configured a virtual cybersecurity lab using Oracle VirtualBox to e
 - Virtualization and networking
 - Networking reconnaisance
 - Packet Analysis
-- Firewall management
-- Securely event investigation
 
 ## Project Documentation
 - [Documentation](Documentation.md)
