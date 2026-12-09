@@ -21,7 +21,7 @@ This project involves building and expanding a virtual cybersecurity lab using O
 ## 4. Project Module
 
 ### Module 1: Virtual Network Configuration
-
+[Module-1 detailed documentation](Module-1-documentation)
 **OBJECTIVES:** Build a virtual environment where multiple operating system can communicate within a controlled network.
 
 **ACTIVITIES:**
@@ -41,7 +41,7 @@ This project involves building and expanding a virtual cybersecurity lab using O
 - Network connectivity testing
 
 ### Module 2: Network Discovery and Port Scanning Using Nmap
-
+[Module-2 detailed documentation](Module-2-documentation)
 **OBJECTIVES:** Discover devices and identify open ports and services within virtual lab.
 
 **ACTIVITIES:**
@@ -58,7 +58,7 @@ This project involves building and expanding a virtual cybersecurity lab using O
 - Understanding network exposure
 
 ### Module 3: Network Traffic Analysis Using Wireshark
-
+[Module-3 detailed documentation](Module-3-documentation)
 **OBJECTIVES:** Capture and analyze network traffic to understand communication between  devices.
 
 **Activities:**
