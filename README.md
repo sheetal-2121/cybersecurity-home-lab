@@ -12,15 +12,11 @@ Designed and configured a virtual cybersecurity lab using Oracle VirtualBox to e
 ## Tools and technologies
 - Nmap
 - Wireshark
-- Windows defender firewall
-- Windows event viewer
 
 ## Project Module
 1. Virtual Network Configuration
 2. Network Discovery and Port Scanning
 3. Network Traffic Analysis.
-4. Firewall Configuration Setting
-5. Windows Event Log Analysis
 
 ## Skills Demonstrated
 - Virtualization and networking
