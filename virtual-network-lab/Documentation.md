@@ -40,7 +40,7 @@ This project involves building and expanding a virtual cybersecurity lab using O
 - IP address identification
 - Network connectivity testing
 
-**FOR DETAILED DOCUMENTATION OF MODULE 1 VISIT** [Module-1-documentation](Module-1-documentation)
+**FOR DETAILED DOCUMENTATION OF MODULE 1 VISIT** [Module-1-documentation](Module-1-documentation.md)
   
 ### Module 2: Network Discovery and Port Scanning Using Nmap
 
@@ -59,7 +59,7 @@ This project involves building and expanding a virtual cybersecurity lab using O
 - Service identification
 - Understanding network exposure
 
-**FOR DETAILED DOCUMENTATION OF MODULE 2 VISIT** [Module-2-documentation](Module-2-documentation)
+**FOR DETAILED DOCUMENTATION OF MODULE 2 VISIT** [Module-2-documentation](Module-2-documentation.md)
 
 ### Module 3: Network Traffic Analysis Using Wireshark
 
@@ -78,7 +78,7 @@ This project involves building and expanding a virtual cybersecurity lab using O
 - Traffic investigation
 - Basic network troubleshooting
 
-**FOR DETAILED DOCUMENTATION OF MODULE 1 VISIT** [Module-3-documentation](Module-3-documentation)
+**FOR DETAILED DOCUMENTATION OF MODULE 1 VISIT** [Module-3-documentation](Module-3-documentation.md)
 
 ### Module 4: Firewall Configuration and Testing
 
