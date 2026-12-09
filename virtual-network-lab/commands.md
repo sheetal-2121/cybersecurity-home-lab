@@ -30,7 +30,7 @@
     ```bash
     nmap -sn 10.0.2.3
     ```
-### 2. Basic Port Scan -> Shows all the Open or closed ports on a network
+### 2. Basic Port Scan -> Shows all the Open or closed ports on the target machine.
 
   **COMMAND USED**
   ```bash
